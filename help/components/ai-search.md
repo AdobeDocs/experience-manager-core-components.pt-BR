@@ -20,10 +20,10 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 6022fccf65523915134f38894fe5689849b2602f
+source-git-commit: a8f6d16fa3ca5d542e9416f97685ef28569adc65
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 16%
+source-wordcount: '801'
+ht-degree: 15%
 ---
 
 # Componente de Pesquisa com IA de conteúdo {#content-ai-search-component}
@@ -34,7 +34,7 @@ O componente Pesquisa com IA de conteúdo fornece aos visitantes do site uma pes
 
 ## Uso {#usage}
 
-O componente Pesquisa com IA de conteúdo permite que os visitantes pesquisem um [Source de conteúdo](https://experienceleague.adobe.com/pt-br/docs/experience-manager-content-ai/using/contentsources) diretamente de uma página e, opcionalmente, vejam um resumo dos resultados gerado por IA. Ele combina uma caixa de pesquisa padrão de texto completo/semântica com um painel **Mostrar resumo gerado por IA** alternável viabilizado pelo AEM Content AI.
+O componente Pesquisa com IA de conteúdo permite que os visitantes pesquisem um [Source de conteúdo](https://experienceleague.adobe.com/en/docs/experience-manager-content-ai/using/contentsources) diretamente de uma página e, opcionalmente, vejam um resumo dos resultados gerado por IA. Ele combina uma caixa de pesquisa padrão de texto completo/semântica com um painel **Mostrar resumo gerado por IA** alternável viabilizado pelo AEM Content AI.
 
 A [caixa de diálogo de edição](#edit-dialog) permite que o autor de conteúdo defina o escopo de conteúdo da pesquisa, o comportamento de pesquisa e as configurações geradoras. Não há caixa de diálogo de design, pois não há configurações disponíveis no nível do modelo.
 
@@ -63,7 +63,7 @@ Para experimentar o componente Pesquisa com IA de Conteúdo, e ver exemplos de s
 
 ## Detalhes técnicos {#technical-details}
 
-A documentação técnica mais recente sobre o Componente de Pesquisa com IA de Conteúdo [&#x200B; pode ser encontrada no GitHub.](https://adobe.com/go/aem_cmp_tech_ai_search_v2_br)
+A documentação técnica mais recente sobre o Componente de Pesquisa com IA de Conteúdo [ pode ser encontrada no GitHub.](https://adobe.com/go/aem_cmp_tech_ai_search_v2)
 
 Mais detalhes sobre o desenvolvimento dos Componentes principais podem ser encontrados na [documentação do desenvolvedor dos Componentes principais.](/help/developing/overview.md)
 
@@ -86,7 +86,7 @@ A caixa de diálogo de edição permite que o autor de conteúdo defina o escopo
   * **PERSONALIZADO** - Uma origem registrada fora dos próprios pipelines de assimilação da AEM
 * **Fontes de conteúdo** - Isso define o Source de conteúdo que este componente pesquisa.
   * As entradas disponíveis correspondem às Fontes de Conteúdo que já existem e são **Disponíveis** e também correspondem ao tipo definido em **Tipo de Source de Conteúdo**
-  * Consulte o documento [Configurar e gerenciar suas Fontes de IA de conteúdo](https://experienceleague.adobe.com/pt-br/docs/experience-manager-content-ai/using/contentsources) para obter detalhes.
+  * Consulte o documento [Configurar e gerenciar suas Fontes de IA de conteúdo](https://experienceleague.adobe.com/en/docs/experience-manager-content-ai/using/contentsources) para obter detalhes.
 
 ### Guia Comportamento de pesquisa {#search-behavior}
 
@@ -102,13 +102,13 @@ A caixa de diálogo de edição permite que o autor de conteúdo defina o escopo
 
 ### Guia Pesquisa gerativa {#generative-search}
 
-![Guia Pesquisa Gerativa da caixa de diálogo de edição](/help/assets/content-ai-search-edit-generative-search.png)
+![Guia Pesquisa Gerativa da caixa de diálogo de edição](/help/assets/content-ai-search-edit-ai-search-mode.png)
 
-* **Mostrar alternância de resumo gerativo para visitantes** - Quando desmarcado, os visitantes não podem alterar se o resumo da IA é exibido.
+* **Mostrar guia Modo de IA aos visitantes** - Quando desmarcada, nenhuma barra de guias é exibida e a API de pesquisa gerativa nunca é chamada.
+  * Os visitantes só veem uma visualização simples dos resultados da pesquisa.
   * O valor padrão é ativado.
-* **Mostrar resumo gerativo por padrão** - Esta opção controla o estado padrão da alternância voltada para o visitante para o resumo gerado pela IA.
+* **Mostrar botão &#39;Repetir&#39; quando a resposta do AI falhar** - A guia &#39;Modo de IA&#39; sempre mostra uma mensagem de erro; essa opção controla somente se um botão &#39;Repetir&#39; for exibido junto com ela.
   * O valor padrão é ativado.
-* **Fallback de Erro GenSearch** - Define como a pesquisa deve se comportar ou gerar erros.
-  * **Somente resultados (ocultar erro)** - Se houver um erro, mostrar apenas os resultados retornados, não o erro e nenhum botão Repetir. Este é o valor padrão.
-  * **Mostrar erro com nova tentativa** - Se houver um erro, mostrar o erro com um botão de nova tentativa.
-  * **Mostrar somente mensagem de erro** - Se houver um erro, mostrar somente a mensagem de erro, nenhum resultado.
+* **Texto do aviso** - Este texto é mostrado abaixo do resumo gerativo na guia Modo de IA.
+  * Deixe vazio (padrão) para usar o aviso de isenção de responsabilidade padrão.
+
