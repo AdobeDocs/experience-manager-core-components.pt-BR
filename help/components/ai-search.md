@@ -20,10 +20,10 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 6022fccf65523915134f38894fe5689849b2602f
+source-git-commit: a8f6d16fa3ca5d542e9416f97685ef28569adc65
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 16%
+source-wordcount: '801'
+ht-degree: 15%
 ---
 
 # Componente de Pesquisa com IA de conteúdo {#content-ai-search-component}
@@ -102,13 +102,13 @@ A caixa de diálogo de edição permite que o autor de conteúdo defina o escopo
 
 ### Guia Pesquisa gerativa {#generative-search}
 
-![Guia Pesquisa Gerativa da caixa de diálogo de edição](/help/assets/content-ai-search-edit-generative-search.png)
+![Guia Pesquisa Gerativa da caixa de diálogo de edição](/help/assets/content-ai-search-edit-ai-search-mode.png)
 
-* **Mostrar alternância de resumo gerativo para visitantes** - Quando desmarcado, os visitantes não podem alterar se o resumo da IA é exibido.
+* **Mostrar guia Modo de IA aos visitantes** - Quando desmarcada, nenhuma barra de guias é exibida e a API de pesquisa gerativa nunca é chamada.
+  * Os visitantes só veem uma visualização simples dos resultados da pesquisa.
   * O valor padrão é ativado.
-* **Mostrar resumo gerativo por padrão** - Esta opção controla o estado padrão da alternância voltada para o visitante para o resumo gerado pela IA.
+* **Mostrar botão &#39;Repetir&#39; quando a resposta do AI falhar** - A guia &#39;Modo de IA&#39; sempre mostra uma mensagem de erro; essa opção controla somente se um botão &#39;Repetir&#39; for exibido junto com ela.
   * O valor padrão é ativado.
-* **Fallback de Erro GenSearch** - Define como a pesquisa deve se comportar ou gerar erros.
-  * **Somente resultados (ocultar erro)** - Se houver um erro, mostrar apenas os resultados retornados, não o erro e nenhum botão Repetir. Este é o valor padrão.
-  * **Mostrar erro com nova tentativa** - Se houver um erro, mostrar o erro com um botão de nova tentativa.
-  * **Mostrar somente mensagem de erro** - Se houver um erro, mostrar somente a mensagem de erro, nenhum resultado.
+* **Texto do aviso** - Este texto é mostrado abaixo do resumo gerativo na guia Modo de IA.
+  * Deixe vazio (padrão) para usar o aviso de isenção de responsabilidade padrão.
+
